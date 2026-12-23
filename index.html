@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opus 5.6 vs GPT-6.3 Astra · Ligerian Labs</title>
+<meta name="description" content="Compare two rivers, two clockwork birds and two cities. Pick your favourites before you see which model made them.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><img src="m/logo-navy.svg" alt="Ligerian Labs"><nav class="route" aria-label="The five duels"></nav><button class="shownames quiet" aria-pressed="false">Show the names</button></header>
+<main><div class="hero"><div id="herostage"></div><div class="veil"></div><div class="say"><h1>One prompt,<br>two rivers</h1><p>Claude Opus 5.6 and GPT-6.3 Astra built the same game on the same Mac. Drag the line to compare their rivers. Pick your favourites across five duels, then reveal the names.</p><div class="row"><a class="go" href="#d1">Start the five duels</a><button class="shownames quiet" aria-pressed="false">Show the names</button></div></div></div>
+<div id="duels"></div>
+<section class="verdict" id="verdict"><svg class="river" viewBox="0 0 1000 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="none" stroke="#6BB6EA" stroke-width="96"><path  pathLength="1" d="M378 -40V420A232 232 0 0 0 610 652H1040"/><path  pathLength="1" d="M518 -40V420A92 92 0 0 0 610 512H1040"/></g><path fill="#FF7350" d="M700 410a130 130 0 0 1 260 0z"/></svg><h2 class="big" id="big" aria-live="polite"></h2><p id="sub"></p><div class="row"><button class="go" id="reveal">Reveal the names</button><button class="quiet" id="again">Start over</button></div><div class="picks"></div></section>
+
+<div class="facts">
+<section id="play"><h2>Sail the Loire yourself</h2>
+<p>Choose a version on a computer with a keyboard and WebGL 2. Turn the sound up as you find the six missing sounds. Each game saves your progress separately in this browser.</p>
+<div class="two"><div><h3>Opus 5.6</h3><div class="row"><a class="go" href="games/opus-v1/index.html">Play the original</a><a class="go" href="games/opus-v2/index.html">Play the revision</a></div></div><div><h3>GPT-6.3 Astra</h3><div class="row"><a class="go" href="games/astra-v1/index.html">Play the original</a><a class="go" href="games/astra-v2/index.html">Play the revision</a></div></div></div></section>
+<section id="results"><h2>Which bird took fifteen hours?</h2>
+<p>One bird took 1 h 57 min to make. The other took 14 h 59 min. Those times include building the clockwork, animating the flight, scoring the film and rendering it.</p><div class="race"><div class="bar"><button data-mode="time" aria-pressed="true">Time</button><button data-mode="tokens" aria-pressed="false">Output tokens</button><button id="run" class="quiet">Run the race again</button><span class="clock"></span></div><div class="leg"><span style="--c:var(--opus)">Opus 5.6</span><span style="--c:var(--astra)">GPT-6.3 Astra</span></div><div id="lanes"></div><p id="wait">The striped section shows the 8 h 25 min Astra spent waiting for the GPU while Opus rendered its film. The labels show time spent working.</p></div>
+<div class="cmp" role="region" aria-label="Time, output tokens and estimated output cost by project" tabindex="0">
+<table><caption>Time spent · Output tokens · Estimated output cost in USD</caption>
+<thead><tr><th scope="col">Project</th><th scope="col">Opus 5.6</th><th scope="col">GPT-6.3 Astra</th></tr></thead>
+<tbody><tr><th scope="row">Octopolis</th><td>2 h 05 min · 345,044 · $6.90</td><td>29 min · 51,500 · $2.06</td></tr><tr><th scope="row">La Loire V1</th><td>4 h 56 min · 992,040 · $19.84</td><td>47 min · 70,000 · $2.80</td></tr><tr><th scope="row">Launch film</th><td>1 h 32 min · 232,417 · $4.65</td><td>25 min · 32,908 · $1.32</td></tr><tr><th scope="row">Remontoir</th><td>14 h 59 min · 920,598 · $18.41</td><td>1 h 57 min · 68,848 · $2.75</td></tr><tr><th scope="row">La Loire V2</th><td>9 h 16 min · 1,943,192 · $38.86</td><td>52 min · 50,767 · $2.03</td></tr></tbody></table></div>
+<p>The estimates use the experiment’s rates of $20 per million output tokens for Opus and $40 for Astra. Input, caching, tools and rendering costs are excluded. <a href="results.csv" download>Download the measurements (CSV)</a></p></section>
+<section><h2>How the comparison works</h2><p>Each model received the same four creative briefs in French. Both got a follow-up request to improve the game’s visuals while keeping its puzzles and navigation. The V2 rows cover that additional work only.</p>
+<p>The runs shared one Mac. Scheduling instructions, restarts and feedback differed. Opus used several agents on its second game pass. The reported times exclude a 19-minute power outage and Astra’s 8 h 25 min wait for the GPU. These figures describe a single set of runs.</p>
+<p>For Octopolis we show the cities from the two launch films. Both use fictional files. The game clips come from automated playthroughs. The films keep their original scores.</p>
+<p>Each duel randomises the sides independently. Your votes stay in this browser. You can clear the results with “Start over”.</p>
+<p><a href="https://github.com/Ligerian-labs/opus-vs-astra" rel="noreferrer">Explore the files on GitHub</a> · <a href="#d1">Return to the first duel</a></p>
+</section>
+</div></main><script src="app.js"></script></body></html>

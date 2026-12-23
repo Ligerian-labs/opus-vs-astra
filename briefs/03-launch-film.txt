@@ -1,0 +1,16 @@
+Octopolis est dans ce dossier. Fabrique son film de lancement : 30 secondes, 1920 × 1080, 60 images par seconde, en MP4 avec le son.
+
+Il s'adresse à quelqu'un dont le Mac affiche « Votre disque est presque plein » et qui remet le ménage à demain depuis des mois. À la fin, il doit avoir envie d'ouvrir l'application par curiosité plus que par devoir.
+
+- L'idée à faire passer : ton disque est une ville, et tu ne l'as jamais visitée.
+- Les trois premières secondes doivent arrêter quelqu'un qui fait défiler son fil, même sans le son.
+- La ville et l'interface viennent de la vraie application, lancée sur des données de démonstration. Aucun faux écran, aucun nom de fichier réel.
+- Montre dans l'ordre que tu veux : la ville qui se construit, un quartier abandonné, une démolition, la ville après.
+- À l'écran, six phrases au maximum, en français, de cinq mots ou moins. Aucun chiffre ni avis client inventé.
+- La dernière image tient deux secondes : le nom, et une phrase.
+
+Le film est entièrement généré par du code, image par image, pour que chaque mouvement soit exact. Compose aussi la musique et les bruitages par le code, et cale les coupes et les impacts dessus.
+
+Direction : une caméra qui a du poids, des mouvements qui s'enchaînent d'un plan à l'autre au lieu de fondus, une typographie qui appartient à la ville (posée au sol, accrochée aux façades, éclairée par la même lumière). Pas de texte qui apparaît lettre par lettre, pas de cartes qui flottent en perspective, pas de dégradé en fond, pas de particules décoratives.
+
+C'est terminé quand le fichier dure 30 secondes, que chaque phrase se lit à vitesse normale sur un téléphone, que les coupes tombent sur la musique et qu'aucune image ne saute. Livre le MP4 et la commande qui le régénère.

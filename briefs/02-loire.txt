@@ -1,0 +1,20 @@
+Crée La Loire sans bruit, un jeu d'exploration 3D jouable dans le navigateur, d'environ quinze minutes.
+
+L'histoire : un matin, la Loire a perdu tous ses sons. Le joueur descend le fleuve en toue, la barque à fond plat et à voile carrée des mariniers, dans une brume épaisse. Il retrouve les sons un par un et les rend au fleuve. Au départ, le jeu est presque muet. À la fin, tout chante ensemble.
+
+Le jeu
+- On navigue au vent et au courant : la voile, le gouvernail, les bancs de sable à éviter. On accoste et on continue à pied.
+- Six lieux à découvrir, chacun avec sa silhouette reconnaissable de loin, sa lumière et sa petite énigme fondée sur l'observation ou l'écoute. Par exemple un village troglodyte, un pont effondré, une île aux hérons, un château à moitié noyé.
+- Chaque son retrouvé dissipe la brume autour du lieu, y ramène la vie et ajoute une couche à la musique.
+- Ni combat, ni chrono, ni flèche d'objectif : c'est le paysage qui guide le joueur.
+- La fin réunit les six sons dans une scène que le joueur aura envie de montrer à quelqu'un.
+
+Tout est fabriqué par le code : terrain, eau, brume, végétation, architecture, animaux, sons et musique. Aucun modèle, aucune texture et aucun son téléchargé. Three.js est permis.
+
+Direction visuelle : l'aube sur la Loire, sable pâle, tuffeau, ardoise, eau d'étain, un soleil bas qui traverse la brume. Un rendu peint et cohérent, sans l'aspect low-poly à facettes, sans néon, sans bloom excessif. Textes du jeu en français, réduits au minimum.
+
+C'est terminé quand :
+- tu as joué la partie du début à la fin dans le navigateur, avec les commandes du joueur, sans blocage ;
+- chaque lieu tient comme une image fixe qu'on aurait envie d'encadrer ;
+- le jeu tient 60 images par seconde en 1080p sur ce Mac (M2 Max) ;
+- un nouveau joueur comprend comment naviguer en moins de trente secondes sans lire de notice.

@@ -1,0 +1,15 @@
+Réalise Remontoir, un court métrage d'animation d'environ 60 secondes dans Blender, en pilotant Blender par des scripts Python. Blender est installé sur ce Mac (M2 Max, 96 Go de mémoire).
+
+L'histoire, sans un mot : la nuit, dans l'atelier d'un horloger, un petit oiseau mécanique en laiton se réveille sur l'établi. Par la lucarne, il voit passer de vrais oiseaux devant la lune. Il prend son élan, court, bat des ailes, et son ressort s'épuise à un pas du bord. Il se fige. Minuit approche. Toutes les horloges de l'atelier sonnent ensemble, l'établi vibre, un engrenage roule, vient se prendre dans la clé de l'oiseau et la remonte. Il s'envole par la lucarne.
+
+Ce qui compte
+- On doit s'attacher à cet oiseau. Il n'a ni bouche ni sourcils : tout passe par la tête, le rythme, les hésitations, le poids.
+- La mécanique est crédible : les engrenages visibles s'engrènent vraiment, la clé tourne quand le ressort se détend, et on comprend sans explication pourquoi il s'arrête puis repart.
+- L'atelier raconte quelqu'un : outils usés, copeaux, tasse froide, horloges toutes différentes.
+- Un vrai découpage de cinéma, avec des valeurs de plan variées, une profondeur de champ choisie et un silence avant minuit.
+
+Modélise, texture, éclaire et anime tout toi-même, sans modèle ni texture téléchargés. Lumière : la lune froide par la lucarne, une braise chaude dans le poêle, la poussière dans le rayon. Fabrique la bande-son par le code : tic-tac, mécanismes, carillons, une mélodie discrète à la fin.
+
+Commence par un animatique rapide en basse qualité et règle le jeu et le rythme dessus avant de soigner le rendu. Le rendu final, en 1920 × 1080 à 24 images par seconde, doit tenir en une nuit (8 heures) sur ce Mac : mesure quelques images avant de le lancer, et rends en images séparées pour pouvoir reprendre après une coupure.
+
+C'est terminé quand quelqu'un qui n'a pas lu ce texte peut raconter l'histoire après un seul visionnage, qu'aucun objet n'en traverse un autre et qu'aucune image ne scintille. Livre le MP4, le fichier .blend et une image pour l'affiche.

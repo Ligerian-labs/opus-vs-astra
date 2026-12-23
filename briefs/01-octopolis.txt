@@ -1,0 +1,22 @@
+Construis Octopolis, une application locale pour Mac qui montre un disque dur comme une ville en 3D : on la survole, on comprend ce qui prend la place, et on démolit ce qui ne sert plus. Les outils de nettoyage habituels affichent des listes que personne n'a envie d'ouvrir. Celui-ci doit donner envie d'explorer.
+
+La ville
+- Un dossier est un quartier, ses fichiers sont des bâtiments. Le volume d'un bâtiment est proportionnel à sa taille réelle sur le disque, pour que l'œil compare juste.
+- L'architecture dit le type de fichier (vidéo, code, photo, archive, application), sans dépendre de la couleur seule.
+- Ce qui n'a pas été ouvert depuis un an a l'air abandonné.
+- La ville se construit sous nos yeux pendant l'analyse. On entre dans un quartier d'un clic, et la recherche nous y fait voler.
+- Octopolis désigne les bâtiments à démolir en priorité (caches, node_modules, doublons, vieux exports) et dit pourquoi pour chacun.
+
+La démolition
+- Elle met les fichiers à la corbeille de macOS, après une confirmation qui liste les chemins et le total. Elle s'annule.
+- L'application ne supprime jamais rien définitivement, ne touche pas aux dossiers système, et précise que la place revient quand on vide la corbeille.
+
+Je vais filmer mon vrai disque : un mode discret remplace tous les noms par de faux noms crédibles. Rien ne sort du Mac.
+
+Direction visuelle : une maquette d'architecte posée sur une table, vraie lumière de fin de journée, matières mates, fenêtres qui s'allument la nuit. Pas de grille néon, pas de dégradé violet, pas de panneaux en verre flouté, pas de boutons en forme de pilule, pas de police à chasse fixe. Interface en français.
+
+C'est terminé quand :
+- l'application analyse mon dossier personnel et reste fluide pendant le survol ;
+- les tailles affichées correspondent à celles de `du` sur cinq dossiers ;
+- une démolition puis une annulation fonctionnent sur un dossier de test que tu crées. Ne démolis rien d'autre ;
+- une seule commande lance le tout.
